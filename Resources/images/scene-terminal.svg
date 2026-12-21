@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="scene scene-code" viewBox="0 0 640 360" role="img" aria-labelledby="sd-t-r"><style>svg{--teal:#1d7272;--rose:#8a4f5d;--blue:#2f5d8a;--green:#3c7a4c;--amber:#8a6a2a;--muted:#5c6678;--ink-2:#33415a;--line-strong:rgba(15,27,45,.22);--bg-elev:#ffffff;--font-sans:Inter,Arial,sans-serif;--font-mono:Menlo,Consolas,monospace}.scene { width: 100%; height: auto; display: block; overflow: visible; }
+.scene * { transform-box: fill-box; transform-origin: center; }
+.scene.is-paused *, .scene.is-paused { animation-play-state: paused !important; }
+.sc-grid { fill: var(--line-strong); opacity: .55; }
+.sc-label { font: 600 13px var(--font-sans); fill: var(--ink-2); letter-spacing: .02em; }
+.sc-axis { stroke: var(--line-strong); stroke-width: 1.2; fill: none; }
+.sc-axis-t { font: 500 11px var(--font-mono); fill: var(--muted); }
+
+/* --- Scene A: T cell and tumour cell --- */
+.sc-tumour-body { fill: color-mix(in srgb, var(--rose) 16%, var(--bg-elev)); stroke: var(--rose); stroke-width: 2; }
+.sc-tumour-nuc { fill: color-mix(in srgb, var(--rose) 38%, var(--bg-elev)); }
+.sc-organelle { fill: color-mix(in srgb, var(--rose) 55%, transparent); }
+.sc-bleb { fill: color-mix(in srgb, var(--rose) 22%, var(--bg-elev)); stroke: var(--rose); stroke-width: 1.5; opacity: 0; animation: bleb 9s ease-in-out infinite; animation-delay: calc(var(--i) * .15s); }
+.sc-tumour { animation: tumour 9s ease-in-out infinite; }
+.sc-tcell-body { fill: color-mix(in srgb, var(--teal) 16%, var(--bg-elev)); stroke: var(--teal); stroke-width: 2; }
+.sc-tcell-nuc { fill: color-mix(in srgb, var(--teal) 40%, var(--bg-elev)); }
+.sc-tcr { stroke: var(--teal); stroke-width: 2.4; stroke-linecap: round; }
+.sc-tcell, .sc-move-label { transform-box: view-box; transform-origin: 0 0; animation: tcell 9s cubic-bezier(.45,0,.3,1) infinite; }
+.sc-granule { fill: var(--amber); animation: granule 9s ease-in infinite; animation-delay: calc(var(--i) * .12s); }
+.sc-flash { fill: none; stroke: var(--amber); stroke-width: 3; opacity: 0; animation: flash 9s ease-out infinite; }
+@keyframes tcell { 0%, 6% { transform: translateX(0); } 36%, 84% { transform: translateX(150px); } 100% { transform: translateX(0); } }
+@keyframes granule { 0%, 40% { transform: translate(0, 0); opacity: 1; } 58% { transform: translate(210px, -6px); opacity: 1; } 64%, 100% { transform: translate(230px, 0); opacity: 0; } }
+@keyframes flash { 0%, 36% { opacity: 0; transform: scale(.4); } 42% { opacity: .9; transform: scale(1); } 54%, 100% { opacity: 0; transform: scale(2.2); } }
+@keyframes tumour { 0% { transform: rotate(0) scale(1); opacity: 1; } 25% { transform: rotate(2deg) scale(1.02); } 55% { transform: rotate(-1deg) scale(1); opacity: 1; } 72%, 86% { transform: rotate(0) scale(.86); opacity: .55; } 100% { transform: rotate(0) scale(1); opacity: 1; } }
+@keyframes bleb { 0%, 60% { opacity: 0; transform: scale(.2); } 70%, 86% { opacity: 1; transform: scale(1); } 96%, 100% { opacity: 0; transform: scale(.2); } }
+
+/* --- Scene B: macrophage and mycobacteria --- */
+.sc-mac-body { fill: color-mix(in srgb, var(--blue) 14%, var(--bg-elev)); stroke: var(--blue); stroke-width: 2; }
+.sc-mac-nuc { fill: color-mix(in srgb, var(--blue) 34%, var(--bg-elev)); animation: drift 9s ease-in-out infinite; }
+.sc-phagosome { fill: none; stroke: color-mix(in srgb, var(--green) 70%, transparent); stroke-width: 2; stroke-dasharray: 4 4; animation: phago 10s linear infinite; animation-delay: calc(var(--i) * -5s); }
+.sc-rod-body { fill: color-mix(in srgb, var(--green) 38%, var(--bg-elev)); stroke: var(--green); stroke-width: 1.6; }
+.sc-rod { transform-box: view-box; transform-origin: 0 0; animation: rod 10s cubic-bezier(.4,0,.2,1) infinite; animation-delay: calc(var(--i) * -2.5s); }
+.sc-free { animation: wiggle 3.2s ease-in-out infinite alternate; animation-delay: calc(var(--i) * -.7s); }
+@keyframes rod { 0% { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); opacity: 0; } 8% { opacity: 1; } 50% { transform: translate(calc(var(--dx) * .25), calc(var(--dy) * .25)) rotate(0); } 62%, 80% { transform: translate(0, 0) rotate(0) scale(.7); opacity: 1; } 92%, 100% { transform: translate(0, 0) scale(.4); opacity: 0; } }
+@keyframes wiggle { from { transform: translate(0, 0) rotate(-8deg); } to { transform: translate(6px, -4px) rotate(8deg); } }
+@keyframes phago { 0% { transform: rotate(0); opacity: .4; } 50% { opacity: 1; } 100% { transform: rotate(360deg); opacity: .4; } }
+@keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(6px, 4px); } }
+
+/* --- Scene C: single-cell embedding --- */
+.sc-dot { fill: var(--c); opacity: .9; animation: settle 10s cubic-bezier(.5,0,.2,1) infinite; animation-delay: calc(var(--j) * 70ms); }
+.sc-cl { opacity: 0; animation: cl 10s ease infinite; animation-delay: calc(var(--k) * 120ms); }
+@keyframes settle { 0%, 6% { transform: translate(var(--dx), var(--dy)); fill: var(--muted); opacity: .45; } 42%, 84% { transform: translate(0, 0); fill: var(--c); opacity: .95; } 100% { transform: translate(var(--dx), var(--dy)); fill: var(--muted); opacity: .45; } }
+@keyframes cl { 0%, 44% { opacity: 0; transform: translateY(6px); } 52%, 82% { opacity: 1; transform: none; } 90%, 100% { opacity: 0; } }
+
+/* --- Scene D: terminal --- */
+.sc-term { fill: #0f1b2d; stroke: rgba(255,255,255,.08); }
+.sc-term-bar { fill: #17243a; }
+.sc-term-title { font: 500 11px var(--font-mono); fill: #8fa0bb; }
+.sc-code { font: 12px var(--font-mono); fill: #dfe6f1; white-space: pre; }
+.sc-code-c { fill: #7f8ea6; font-style: italic; }
+.sc-code-o { fill: #7cc48a; }
+.sc-type { fill: #0f1b2d; transform-origin: 100% 50%; }
+.sc-caret { fill: #7fdccf; animation: caret 1s steps(1) infinite; }
+.sc-bar { fill: color-mix(in srgb, var(--teal) 70%, transparent); transform-origin: 50% 100%; animation: bar 12s cubic-bezier(.3,0,.2,1) infinite; animation-delay: calc(var(--i) * .12s); }
+@keyframes caret { 50% { opacity: 0; } }
+@keyframes bar { 0%, 4% { transform: scaleY(0); } 30%, 88% { transform: scaleY(1); } 100% { transform: scaleY(0); } }
+.sc-type[style*="--i:0;"] { animation: type0 12s steps(22) infinite; }
+@keyframes type0 { 0%, 2% { transform: scaleX(1); } 11%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:1;"] { animation: type1 12s steps(22) infinite; }
+@keyframes type1 { 0%, 12% { transform: scaleX(1); } 21%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:2;"] { animation: type2 12s steps(22) infinite; }
+@keyframes type2 { 0%, 22% { transform: scaleX(1); } 31%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:3;"] { animation: type3 12s steps(22) infinite; }
+@keyframes type3 { 0%, 32% { transform: scaleX(1); } 41%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:4;"] { animation: type4 12s steps(22) infinite; }
+@keyframes type4 { 0%, 42% { transform: scaleX(1); } 51%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:5;"] { animation: type5 12s steps(22) infinite; }
+@keyframes type5 { 0%, 52% { transform: scaleX(1); } 61%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:6;"] { animation: type6 12s steps(22) infinite; }
+@keyframes type6 { 0%, 62% { transform: scaleX(1); } 71%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+
+</style><title id="sd-t-r">Animated illustration: an R terminal types a single-cell analysis pipeline while a quality-control histogram builds.</title>
+<rect x="36" y="36" width="470" height="290" rx="12" class="sc-term"/>
+<rect x="36" y="36" width="470" height="30" rx="12" class="sc-term-bar"/><rect x="36" y="54" width="470" height="12" class="sc-term-bar"/>
+<circle cx="58" cy="51" r="5" fill="#e07a7a"/><circle cx="76" cy="51" r="5" fill="#e3c06f"/><circle cx="94" cy="51" r="5" fill="#7cc48a"/>
+<text x="271" y="56" class="sc-term-title" text-anchor="middle">analysis.R</text>
+<text x="62" y="92" class="sc-code sc-code-c"># single-cell workflow, schematic</text><rect x="58" y="77" width="247" height="21" class="sc-type" style="--i:0;--n:33"/><text x="62" y="124" class="sc-code sc-code-p">&gt; library(Seurat)</text><rect x="58" y="109" width="152" height="21" class="sc-type" style="--i:1;--n:20"/><text x="62" y="156" class="sc-code sc-code-p">&gt; obj &lt;- CreateSeuratObject(counts, min.cells = 3)</text><rect x="58" y="141" width="393" height="21" class="sc-type" style="--i:2;--n:53"/><text x="62" y="188" class="sc-code sc-code-p">&gt; obj &lt;- subset(obj, percent.mt &lt; mt_cutoff)</text><rect x="58" y="173" width="349" height="21" class="sc-type" style="--i:3;--n:47"/><text x="62" y="220" class="sc-code sc-code-p">&gt; obj &lt;- SCTransform(obj) |&gt; RunPCA() |&gt; RunUMAP(dims = 1:30)</text><rect x="58" y="205" width="440" height="21" class="sc-type" style="--i:4;--n:64"/><text x="62" y="252" class="sc-code sc-code-p">&gt; obj &lt;- FindNeighbors(obj) |&gt; FindClusters()</text><rect x="58" y="237" width="356" height="21" class="sc-type" style="--i:5;--n:48"/><text x="62" y="284" class="sc-code sc-code-o">✔ clusters ready for annotation</text><rect x="58" y="269" width="232" height="21" class="sc-type" style="--i:6;--n:31"/>
+<rect x="62" y="301" width="9" height="18" class="sc-caret"/>
+<g class="sc-histo"><path d="M524 302H622" class="sc-axis"/><rect x="530" y="270" width="8" height="30" rx="2" class="sc-bar" style="--i:0"/><rect x="543" y="242" width="8" height="58" rx="2" class="sc-bar" style="--i:1"/><rect x="556" y="208" width="8" height="92" rx="2" class="sc-bar" style="--i:2"/><rect x="569" y="180" width="8" height="120" rx="2" class="sc-bar" style="--i:3"/><rect x="582" y="216" width="8" height="84" rx="2" class="sc-bar" style="--i:4"/><rect x="595" y="254" width="8" height="46" rx="2" class="sc-bar" style="--i:5"/><rect x="608" y="278" width="8" height="22" rx="2" class="sc-bar" style="--i:6"/><text x="573" y="322" class="sc-axis-t" text-anchor="middle">QC</text></g>
+</svg>

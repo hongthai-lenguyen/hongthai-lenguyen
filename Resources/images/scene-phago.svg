@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="scene scene-phago" viewBox="0 0 640 360" role="img" aria-labelledby="sb-t-r"><style>svg{--teal:#1d7272;--rose:#8a4f5d;--blue:#2f5d8a;--green:#3c7a4c;--amber:#8a6a2a;--muted:#5c6678;--ink-2:#33415a;--line-strong:rgba(15,27,45,.22);--bg-elev:#ffffff;--font-sans:Inter,Arial,sans-serif;--font-mono:Menlo,Consolas,monospace}.scene { width: 100%; height: auto; display: block; overflow: visible; }
+.scene * { transform-box: fill-box; transform-origin: center; }
+.scene.is-paused *, .scene.is-paused { animation-play-state: paused !important; }
+.sc-grid { fill: var(--line-strong); opacity: .55; }
+.sc-label { font: 600 13px var(--font-sans); fill: var(--ink-2); letter-spacing: .02em; }
+.sc-axis { stroke: var(--line-strong); stroke-width: 1.2; fill: none; }
+.sc-axis-t { font: 500 11px var(--font-mono); fill: var(--muted); }
+
+/* --- Scene A: T cell and tumour cell --- */
+.sc-tumour-body { fill: color-mix(in srgb, var(--rose) 16%, var(--bg-elev)); stroke: var(--rose); stroke-width: 2; }
+.sc-tumour-nuc { fill: color-mix(in srgb, var(--rose) 38%, var(--bg-elev)); }
+.sc-organelle { fill: color-mix(in srgb, var(--rose) 55%, transparent); }
+.sc-bleb { fill: color-mix(in srgb, var(--rose) 22%, var(--bg-elev)); stroke: var(--rose); stroke-width: 1.5; opacity: 0; animation: bleb 9s ease-in-out infinite; animation-delay: calc(var(--i) * .15s); }
+.sc-tumour { animation: tumour 9s ease-in-out infinite; }
+.sc-tcell-body { fill: color-mix(in srgb, var(--teal) 16%, var(--bg-elev)); stroke: var(--teal); stroke-width: 2; }
+.sc-tcell-nuc { fill: color-mix(in srgb, var(--teal) 40%, var(--bg-elev)); }
+.sc-tcr { stroke: var(--teal); stroke-width: 2.4; stroke-linecap: round; }
+.sc-tcell, .sc-move-label { transform-box: view-box; transform-origin: 0 0; animation: tcell 9s cubic-bezier(.45,0,.3,1) infinite; }
+.sc-granule { fill: var(--amber); animation: granule 9s ease-in infinite; animation-delay: calc(var(--i) * .12s); }
+.sc-flash { fill: none; stroke: var(--amber); stroke-width: 3; opacity: 0; animation: flash 9s ease-out infinite; }
+@keyframes tcell { 0%, 6% { transform: translateX(0); } 36%, 84% { transform: translateX(150px); } 100% { transform: translateX(0); } }
+@keyframes granule { 0%, 40% { transform: translate(0, 0); opacity: 1; } 58% { transform: translate(210px, -6px); opacity: 1; } 64%, 100% { transform: translate(230px, 0); opacity: 0; } }
+@keyframes flash { 0%, 36% { opacity: 0; transform: scale(.4); } 42% { opacity: .9; transform: scale(1); } 54%, 100% { opacity: 0; transform: scale(2.2); } }
+@keyframes tumour { 0% { transform: rotate(0) scale(1); opacity: 1; } 25% { transform: rotate(2deg) scale(1.02); } 55% { transform: rotate(-1deg) scale(1); opacity: 1; } 72%, 86% { transform: rotate(0) scale(.86); opacity: .55; } 100% { transform: rotate(0) scale(1); opacity: 1; } }
+@keyframes bleb { 0%, 60% { opacity: 0; transform: scale(.2); } 70%, 86% { opacity: 1; transform: scale(1); } 96%, 100% { opacity: 0; transform: scale(.2); } }
+
+/* --- Scene B: macrophage and mycobacteria --- */
+.sc-mac-body { fill: color-mix(in srgb, var(--blue) 14%, var(--bg-elev)); stroke: var(--blue); stroke-width: 2; }
+.sc-mac-nuc { fill: color-mix(in srgb, var(--blue) 34%, var(--bg-elev)); animation: drift 9s ease-in-out infinite; }
+.sc-phagosome { fill: none; stroke: color-mix(in srgb, var(--green) 70%, transparent); stroke-width: 2; stroke-dasharray: 4 4; animation: phago 10s linear infinite; animation-delay: calc(var(--i) * -5s); }
+.sc-rod-body { fill: color-mix(in srgb, var(--green) 38%, var(--bg-elev)); stroke: var(--green); stroke-width: 1.6; }
+.sc-rod { transform-box: view-box; transform-origin: 0 0; animation: rod 10s cubic-bezier(.4,0,.2,1) infinite; animation-delay: calc(var(--i) * -2.5s); }
+.sc-free { animation: wiggle 3.2s ease-in-out infinite alternate; animation-delay: calc(var(--i) * -.7s); }
+@keyframes rod { 0% { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); opacity: 0; } 8% { opacity: 1; } 50% { transform: translate(calc(var(--dx) * .25), calc(var(--dy) * .25)) rotate(0); } 62%, 80% { transform: translate(0, 0) rotate(0) scale(.7); opacity: 1; } 92%, 100% { transform: translate(0, 0) scale(.4); opacity: 0; } }
+@keyframes wiggle { from { transform: translate(0, 0) rotate(-8deg); } to { transform: translate(6px, -4px) rotate(8deg); } }
+@keyframes phago { 0% { transform: rotate(0); opacity: .4; } 50% { opacity: 1; } 100% { transform: rotate(360deg); opacity: .4; } }
+@keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(6px, 4px); } }
+
+/* --- Scene C: single-cell embedding --- */
+.sc-dot { fill: var(--c); opacity: .9; animation: settle 10s cubic-bezier(.5,0,.2,1) infinite; animation-delay: calc(var(--j) * 70ms); }
+.sc-cl { opacity: 0; animation: cl 10s ease infinite; animation-delay: calc(var(--k) * 120ms); }
+@keyframes settle { 0%, 6% { transform: translate(var(--dx), var(--dy)); fill: var(--muted); opacity: .45; } 42%, 84% { transform: translate(0, 0); fill: var(--c); opacity: .95; } 100% { transform: translate(var(--dx), var(--dy)); fill: var(--muted); opacity: .45; } }
+@keyframes cl { 0%, 44% { opacity: 0; transform: translateY(6px); } 52%, 82% { opacity: 1; transform: none; } 90%, 100% { opacity: 0; } }
+
+/* --- Scene D: terminal --- */
+.sc-term { fill: #0f1b2d; stroke: rgba(255,255,255,.08); }
+.sc-term-bar { fill: #17243a; }
+.sc-term-title { font: 500 11px var(--font-mono); fill: #8fa0bb; }
+.sc-code { font: 12px var(--font-mono); fill: #dfe6f1; white-space: pre; }
+.sc-code-c { fill: #7f8ea6; font-style: italic; }
+.sc-code-o { fill: #7cc48a; }
+.sc-type { fill: #0f1b2d; transform-origin: 100% 50%; }
+.sc-caret { fill: #7fdccf; animation: caret 1s steps(1) infinite; }
+.sc-bar { fill: color-mix(in srgb, var(--teal) 70%, transparent); transform-origin: 50% 100%; animation: bar 12s cubic-bezier(.3,0,.2,1) infinite; animation-delay: calc(var(--i) * .12s); }
+@keyframes caret { 50% { opacity: 0; } }
+@keyframes bar { 0%, 4% { transform: scaleY(0); } 30%, 88% { transform: scaleY(1); } 100% { transform: scaleY(0); } }
+.sc-type[style*="--i:0;"] { animation: type0 12s steps(22) infinite; }
+@keyframes type0 { 0%, 2% { transform: scaleX(1); } 11%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:1;"] { animation: type1 12s steps(22) infinite; }
+@keyframes type1 { 0%, 12% { transform: scaleX(1); } 21%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:2;"] { animation: type2 12s steps(22) infinite; }
+@keyframes type2 { 0%, 22% { transform: scaleX(1); } 31%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:3;"] { animation: type3 12s steps(22) infinite; }
+@keyframes type3 { 0%, 32% { transform: scaleX(1); } 41%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:4;"] { animation: type4 12s steps(22) infinite; }
+@keyframes type4 { 0%, 42% { transform: scaleX(1); } 51%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:5;"] { animation: type5 12s steps(22) infinite; }
+@keyframes type5 { 0%, 52% { transform: scaleX(1); } 61%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+.sc-type[style*="--i:6;"] { animation: type6 12s steps(22) infinite; }
+@keyframes type6 { 0%, 62% { transform: scaleX(1); } 71%, 92% { transform: scaleX(0); } 96%, 100% { transform: scaleX(1); } }
+
+</style><title id="sb-t-r">Animated illustration: a macrophage extends pseudopods and engulfs rod-shaped mycobacteria into phagosomes.</title>
+<defs><pattern id="g-br" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" class="sc-grid"/></pattern></defs><rect width="640" height="360" fill="url(#g-br)"/>
+<path d="M421.1,190.0 C421.8,205.1 417.5,222.1 410.6,236.5 C403.8,251.0 393.3,269.0 379.9,276.4 C366.5,283.9 346.0,282.5 330.0,281.4 C314.0,280.3 297.4,277.2 283.9,269.8 C270.4,262.4 255.6,250.1 248.9,236.8 C242.2,223.5 243.6,205.5 243.8,190.0 C244.0,174.5 243.6,157.5 250.1,143.9 C256.6,130.3 269.5,116.8 282.8,108.3 C296.1,99.7 315.1,91.2 330.0,92.6 C344.9,94.0 359.5,107.9 372.3,116.8 C385.0,125.7 398.4,133.6 406.5,145.8 C414.7,158.0 420.4,174.9 421.1,190.0Z" class="sc-mac-body"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M421.1,190.0 C421.8,205.1 417.5,222.1 410.6,236.5 C403.8,251.0 393.3,269.0 379.9,276.4 C366.5,283.9 346.0,282.5 330.0,281.4 C314.0,280.3 297.4,277.2 283.9,269.8 C270.4,262.4 255.6,250.1 248.9,236.8 C242.2,223.5 243.6,205.5 243.8,190.0 C244.0,174.5 243.6,157.5 250.1,143.9 C256.6,130.3 269.5,116.8 282.8,108.3 C296.1,99.7 315.1,91.2 330.0,92.6 C344.9,94.0 359.5,107.9 372.3,116.8 C385.0,125.7 398.4,133.6 406.5,145.8 C414.7,158.0 420.4,174.9 421.1,190.0Z;M421.5,190.0 C421.5,205.8 419.5,223.7 412.2,237.4 C404.9,251.2 391.2,266.0 377.5,272.3 C363.8,278.7 344.8,277.2 330.0,275.4 C315.2,273.7 301.4,268.6 288.5,261.9 C275.6,255.1 260.0,246.8 252.3,234.8 C244.6,222.9 243.3,205.6 242.2,190.0 C241.0,174.4 238.7,154.9 245.4,141.1 C252.1,127.4 268.1,114.8 282.2,107.3 C296.3,99.8 314.3,95.8 330.0,96.1 C345.7,96.5 362.8,101.7 376.5,109.4 C390.2,117.1 404.7,129.1 412.2,142.5 C419.7,155.9 421.5,174.2 421.5,190.0Z;M417.6,190.0 C418.8,205.2 419.3,223.9 412.6,237.7 C406.0,251.5 391.5,264.2 377.7,272.6 C363.9,281.1 345.1,289.8 330.0,288.4 C314.9,287.1 299.5,273.8 286.9,264.7 C274.3,255.5 261.7,246.0 254.6,233.5 C247.6,221.1 244.5,204.5 244.5,190.0 C244.5,175.5 248.5,160.4 254.7,146.5 C260.9,132.6 269.3,113.6 281.8,106.6 C294.4,99.6 314.3,104.3 330.0,104.8 C345.7,105.3 363.8,102.9 376.3,109.8 C388.8,116.8 398.2,133.3 405.1,146.6 C412.0,160.0 416.3,174.8 417.6,190.0Z;M421.1,190.0 C421.8,205.1 417.5,222.1 410.6,236.5 C403.8,251.0 393.3,269.0 379.9,276.4 C366.5,283.9 346.0,282.5 330.0,281.4 C314.0,280.3 297.4,277.2 283.9,269.8 C270.4,262.4 255.6,250.1 248.9,236.8 C242.2,223.5 243.6,205.5 243.8,190.0 C244.0,174.5 243.6,157.5 250.1,143.9 C256.6,130.3 269.5,116.8 282.8,108.3 C296.1,99.7 315.1,91.2 330.0,92.6 C344.9,94.0 359.5,107.9 372.3,116.8 C385.0,125.7 398.4,133.6 406.5,145.8 C414.7,158.0 420.4,174.9 421.1,190.0Z" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"/></path>
+<path d="M326.0,170.0 C326.2,177.4 327.2,187.6 322.8,192.8 C318.5,198.1 307.3,201.9 300.0,201.6 C292.7,201.3 283.4,196.3 279.0,191.0 C274.5,185.8 273.9,177.5 273.4,170.0 C273.0,162.5 271.9,151.9 276.3,146.3 C280.7,140.7 292.5,135.9 300.0,136.3 C307.5,136.7 317.0,143.1 321.3,148.7 C325.6,154.3 325.7,162.6 326.0,170.0Z" class="sc-mac-nuc"/>
+<circle cx="350" cy="190" r="22" class="sc-phagosome" style="--i:0"/>
+<circle cx="370" cy="230" r="18" class="sc-phagosome" style="--i:1"/>
+<g class="sc-rod" style="--dx:-150px;--dy:-40px;--r:-20deg;--i:0"><rect x="318" y="176" width="34" height="12" rx="6" class="sc-rod-body"/></g><g class="sc-rod" style="--dx:170px;--dy:-70px;--r:30deg;--i:1"><rect x="328" y="182" width="34" height="12" rx="6" class="sc-rod-body"/></g><g class="sc-rod" style="--dx:160px;--dy:80px;--r:-35deg;--i:2"><rect x="318" y="188" width="34" height="12" rx="6" class="sc-rod-body"/></g><g class="sc-rod" style="--dx:-170px;--dy:70px;--r:15deg;--i:3"><rect x="328" y="194" width="34" height="12" rx="6" class="sc-rod-body"/></g>
+<rect x="60" y="70" width="30" height="11" rx="5.5" class="sc-rod-body sc-free" style="--i:0;transform-origin:75px 75px"/><rect x="560" y="90" width="30" height="11" rx="5.5" class="sc-rod-body sc-free" style="--i:1;transform-origin:575px 95px"/><rect x="70" y="300" width="30" height="11" rx="5.5" class="sc-rod-body sc-free" style="--i:2;transform-origin:85px 305px"/><rect x="540" y="300" width="30" height="11" rx="5.5" class="sc-rod-body sc-free" style="--i:3;transform-origin:555px 305px"/><rect x="600" y="200" width="30" height="11" rx="5.5" class="sc-rod-body sc-free" style="--i:4;transform-origin:615px 205px"/>
+<text x="330" y="322" class="sc-label" text-anchor="middle">Macrophage</text>
+<text x="88" y="60" class="sc-label" text-anchor="middle">M. tuberculosis</text>
+</svg>
