@@ -282,9 +282,9 @@ Research Assistant, BSL-3 Laboratory (since Jul 2025) · Research Assistant, Bio
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake-dark.svg?v=1798026543"><img alt="A snake moving across my GitHub contribution calendar" src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake.svg?v=1798026543" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake-dark.svg?v=1798027294"><img alt="A snake moving across my GitHub contribution calendar" src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake.svg?v=1798027294" width="100%"></picture>
 
-<img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-readme-stats.svg?v=1798026543" height="135" alt="GitHub statistics">
+<img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-readme-stats.svg?v=1798027294" height="135" alt="GitHub statistics">
 <img src="https://streak-stats.demolab.com/?user=hongthai-lenguyen&theme=transparent&hide_border=true&title_color=10B981&ring=10B981&fire=10B981&currStreakLabel=10B981&dates=777777&sideLabels=777777&sideNums=777777&currStreakNum=777777" height="135" alt="GitHub contribution streak">
 
 <br>
