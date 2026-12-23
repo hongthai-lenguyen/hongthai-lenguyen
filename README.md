@@ -1,233 +1,349 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header" />
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/hero-light.svg" width="100%" alt="HongThai LeNguyen. Computational biologist: wet lab, dry lab and AI. How the human immune system adapts when it meets a pathogen, a tumour or a pregnancy."></picture>
+
+<a href="https://hongthai-lenguyen.github.io"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/portfolio-badge.svg" width="100%" alt="Explore my research on my portfolio website: hongthai-lenguyen.github.io"></a>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-contact-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-contact-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-contact-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-contact-light.svg" width="94%" alt="Get in touch"></picture>
+
+<a href="mailto:hongthai.lenguyen@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-email-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-email-light.svg" height="43" alt="Email"></picture></a>
+<a href="https://www.linkedin.com/in/hong-thai-le-nguyen/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-linkedin-light.svg" height="43" alt="LinkedIn"></picture></a>
+<a href="https://orcid.org/0009-0009-2296-3506"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-orcid-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-orcid-light.svg" height="43" alt="ORCID 0009-0009-2296-3506"></picture></a>
+<a href="https://www.oucru.org/people/le-nguyen-hong-thai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-oucru-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-oucru-light.svg" height="43" alt="OUCRU researcher profile"></picture></a>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-page-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-page-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-page-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-page-light.svg" width="94%" alt="On this page"></picture>
+
+<a href="#about"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-about-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-about-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-about-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-about-light.svg" width="23.5%" alt="About"></picture></a>
+<a href="#programmes"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-programmes-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-programmes-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-programmes-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-programmes-light.svg" width="23.5%" alt="Programmes"></picture></a>
+<a href="#bench"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-bench-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-bench-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-bench-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-bench-light.svg" width="23.5%" alt="Bench to model"></picture></a>
+<a href="#publications"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-publications-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-publications-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-publications-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-publications-light.svg" width="23.5%" alt="Publications"></picture></a>
+<a href="#experience"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-experience-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-experience-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-experience-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-experience-light.svg" width="23.5%" alt="Experience"></picture></a>
+<a href="#work"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-work-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-work-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-work-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-work-light.svg" width="23.5%" alt="Selected work"></picture></a>
+<a href="#toolkit"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-toolkit-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-toolkit-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-toolkit-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-toolkit-light.svg" width="23.5%" alt="Toolkit"></picture></a>
+<a href="#training"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-training-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-training-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-training-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/nav-training-light.svg" width="23.5%" alt="Education and biosafety training"></picture></a>
+
+</div>
 
 <br>
-  <img src="https://img.shields.io/badge/Computational_Biologist-Wet_Lab_%E2%9C%95_Dry_Lab-darkred?style=for-the-badge" alt="Dual Competency Badge">
-  <br><br>
-  <h1>🧬 HongThai LeNguyen 🧬</h1>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=800&lines=Bioinformatician+%26+Data+Scientist;Bridging+Wet-Lab+Biology+%26+Computational+Science;Research+Assistant+%40+OUCRU;From+Molecules+to+Mechanisms" alt="Typing SVG" /></a>
-  <br>
 
-<p align="center">
-    <a href="mailto:hongthai.lenguyen@outlook.com"><img src="https://img.shields.io/badge/Email-hongthai.lenguyen%40outlook.com-blue?style=for-the-badge&logo=gmail"></a>
-    <a href="https://www.linkedin.com/in/hong-thai-le-nguyen/"><img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin"></a>
-    <a href="https://github.com/hongthai-lenguyen"><img src="https://img.shields.io/badge/GitHub-hongthai--lenguyen-black?style=for-the-badge&logo=github"></a>
-    <a href="https://orcid.org/0009-0009-2296-3506"><img src="https://img.shields.io/badge/ORCID-0009--0009--2296--3506-green?style=for-the-badge&logo=orcid"></a>
-    <a href="https://www.oucru.org/people/le-nguyen-hong-thai/"><img src="https://img.shields.io/badge/OUCRU-Researcher_Profile-darkred?style=for-the-badge&logo=oxford"></a>
-  </p>
+<a id="about"></a>
 
-<p align="center">
-    <img src="https://komarev.com/ghpvc/?username=hongthai-lenguyen&label=Profile%20views&color=0e75b6&style=flat-square" alt="hongthai-lenguyen" />
-  </p>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-about-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-about-light.svg" height="52" alt="About me"></picture></h3>
 
-<p align="center">
-    <strong>
-      <a href="#-about-me">🧭 About</a>  |  
-      <a href="#-skills--tech-stack">🧰 Tech Stack</a>  |  
-      <a href="#-publications--scientific-output">📚 Publications</a>  |  
-      <a href="#-experience">🔬 Experience</a>  |  
-      <a href="#-projects">🚀 Projects</a>  |  
-      <a href="#-github-analytics">📊 GitHub Analytics</a>
-    </strong>
-  </p>
-</div>
+<a href="https://hongthai-lenguyen.github.io/activities/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/about-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/about-light.svg" width="100%" alt="HongThai LeNguyen in the laboratory at OUCRU. I study the human immune response with multi-omics, and I generate much of that data myself. Omics layers: single-cell, repertoire, spatial, proteomic and metabolomic."></picture></a>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" />
-</div>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Nerd%20Face.png" alt="Nerd Face" width="25" height="25" /> About Me
-
-**Bridging Wet-Lab Biology & Computational Science**
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="70%">
-        I stand at the intersection of wet-lab biology and computational bioinformatics, turning high-dimensional molecular data into reproducible, mechanistically grounded insights. My background spans BSL-3 infectious disease research, biochemistry, immunology, single-cell omics.<br><br>
-        <blockquote>
-          <b>The "Bench-to-Byte" Philosophy:</b> I integrate deep experimental expertise with state-of-the-art analytics to correct technical biases while preserving biological truth — delivering actionable, independently validated discoveries.
-        </blockquote>
-      </td>
-      <td width="30%" align="center">
-        <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="150" alt="DNA GIF">
-      </td>
-    </tr>
-  </table>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" />
-</div>
-
-## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" alt="Comet" width="25" height="25"/> Skills & Tech Stack
+I work with **clinical samples**, and with **pathogenic bacteria in BSL-2 and BSL-3** laboratories. I connect the omics layers measured from them, then model them computationally.
 
 <div align="center">
 
-| 🧬 Transcriptomics & Bioinformatics                                                                                                                                                                                                                                                                                                                                                                                                        | 🧪 Wet-Lab & Molecular Biology                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | ⚙️ Architecture & DevOps                                                                                                                                                                                               | 🧩 Structural Biology                                                                                                                                                                                                                                                                                                                                                                      |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![Seurat](https://img.shields.io/badge/Seurat-Integration-blue?style=flat-square)<br>![Scanpy](https://img.shields.io/badge/Scanpy-Python-blue?style=flat-square)<br>![DESeq2](https://img.shields.io/badge/DESeq2-Bulk_RNA-blue?style=flat-square)<br>![WGCNA](https://img.shields.io/badge/WGCNA-Network_Analysis-blue?style=flat-square)<br>![SCENIC](https://img.shields.io/badge/SCENIC-Gene_Regulatory-blue?style=flat-square) | ![BSL-3](https://img.shields.io/badge/BSL--3_Containment-Mycobacterium_tb-darkred?style=flat-square)<br>![scRNA-seq](https://img.shields.io/badge/scRNA--seq-Library_Preparation-darkred?style=flat-square)<br>![Cloning](https://img.shields.io/badge/Molecular_Cloning-Recombinant_DNA-darkred?style=flat-square)<br>![Protein](https://img.shields.io/badge/Protein_Expression_%7C_Purification-Chromatography-darkred?style=flat-square)<br>![GC-MS](https://img.shields.io/badge/GC--MS-Mass_Spectrometry-darkred?style=flat-square) | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,r,docker,linux,bash&theme=light" /></a><br>![Nextflow](https://img.shields.io/badge/Nextflow-Pipelines-brightgreen?style=flat-square) | ![ColabFold](https://img.shields.io/badge/ColabFold-AlphaFold2-orange?style=flat-square)<br>![AutoDock Vina](https://img.shields.io/badge/AutoDock_Vina-Molecular_Docking-orange?style=flat-square)<br>![GROMACS](https://img.shields.io/badge/GROMACS-MD_Simulations-orange?style=flat-square)<br>![PyMOL](https://img.shields.io/badge/PyMOL-Visualization-orange?style=flat-square) |
+<a href="#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/step-now-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/step-now-light.svg" width="274" alt="Now: Research Assistant, Tuberculosis Group, Oxford University Clinical Research Unit (OUCRU), Ho Chi Minh City, Vietnam"></picture></a>
+<a href="#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/step-alongside-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/step-alongside-light.svg" width="274" alt="Alongside: Bioinformatician and Data Scientist, Pythia Biosciences. Bioinformatics collaborator, University of Newcastle, Australia"></picture></a>
+<a href="https://hongthai-lenguyen.github.io/projects/dmg-adapts-brain-cancer.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/step-next-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/step-next-light.svg" width="274" alt="Next: PhD, DMG-ADAPTS, Cancer Signalling Research Group, University of Newcastle, Australia"></picture></a>
 
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" />
-</div>
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122003-1c7d9078-357a-47f5-81c7-1c4f2552e143.png" alt="Feather" width="25" height="25"/> Publications & Scientific Output
-
-### 🥇 Under Review
-
-**[1] Whole blood transcriptional responses associated with bacterial burden in pulmonary tuberculosis.**<br>
-Le N.T.H., Thai T.M., Hai H.T., Hong V.L., **Le Nguyen H.T.**, Trinh T., Thu D.D.A., Ha D.T.M., Nghia H.D.T., Thwaites G., Thuong N.T.T. (2026). *bioRxiv (preprint).* DOI: [10.64898/2026.01.29.702471](https://doi.org/10.64898/2026.01.29.702471)<br>
-
-> 🔬 **Contribution:** Engineered high-resolution customed processing scRNA-seq pipelines for advanced deconvolution matrices to quantify complex immune cell heterogeneity from bulk RNA-seq data.
-
-### 🤝 Co-Authorship
-
-**[2] Single-cell profiling of blood and cerebrospinal fluid in tuberculous meningitis reveals immune cell heterogeneity.**<br>
-Tram T.T.B., Lucy.G, **Le Nguyen H.T.**, Nguyen T.T.T. *et al.* (2025). *The Journal of Immunology*. DOI: [10.1093/jimmun/vkaf186](https://academic.oup.com/jimmunol/advance-article/doi/10.1093/jimmun/vkaf186/8228553)<br>
-
-> 🔬 **Contribution:** Spearheaded the computational mapping of transcriptomic signatures across distinct physiological compartments to identify neuro-immune axes, defining the inflammatory microenvironment of the human central nervous system during active infection.<br>
-> <ins>**📰 Featured Institutional Spotlight:**</ins> [*New study maps immune cells fuelling harmful inflammation in TBM*](https://www.oucru.org/new-study-maps-immune-cells-fuelling-harmful-inflammation-in-tbm/) *(OUCRU Press Release).*
-
-**[3] Functional characterization of a novel bark-specific multi-product monoterpene synthase from the rubber tree (*Hevea brasiliensis*).**<br>
-Tran H., **Le T.**, Pham B., Nguyen T. (2025). *Functional Plant Biology.* DOI: [10.1071/FP25129](https://connectsci.au/fp/article-abstract/doi/10.1071/FP25129/266331)<br>
-
-> 🔬 **Contribution:** Contributed to protein function prediction, truncated sequence design, and end-to-end wet-lab validation encompassing protein expression, cloning, purification, and rigorous GC-MS characterization.
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" />
-</div>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" alt="Microscope" width="25" height="25" /> Experience
-
-> 💡 *Note: Click on a laboratory or company to expand detailed responsibilities and achievements.*
+**My story in three parts. Select one to open it.**
 
 <details>
-<summary><strong>🧬 Oxford University Clinical Research Unit (OUCRU) | Ho Chi Minh City, Vietnam</strong></summary>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-start-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-start-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-start-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-start-light.svg" width="94%" alt="Where it started"></picture></summary>
+<br>
+<div align="left">
+
+I completed a BSc in Biotechnology at VNUHCM University of Science, Ho Chi Minh City. My thesis combined sequence mining and structural analysis with recombinant protein expression and GC–MS to characterise a terpene synthase from the rubber tree, work that contributed to a publication in *Functional Plant Biology*.
+
+</div>
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-how-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-how-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-how-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-how-light.svg" width="94%" alt="How I work"></picture></summary>
+<br>
+<div align="left">
+
+> **The "Bench-to-Byte" philosophy**
+>
+> Much of the noise in single-cell data is created before sequencing, during sample collection and cell handling. I therefore treat the wet-lab protocol as part of the analysis.
+
+Protecting fragile cells, choosing fresh or fixed chemistry deliberately, and anticipating the statistical model early make the resulting biology easier to trust. [See the whole loop](#bench).
+
+</div>
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-brain-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-brain-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-brain-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-brain-light.svg" width="94%" alt="Why the brain"></picture></summary>
+<br>
+<div align="left">
+
+Tuberculous meningitis showed me how much of the immune response in the brain can only be read indirectly, through cerebrospinal fluid and blood. That curiosity carries me from meningitis to paediatric brain cancer, where the same readouts may help follow a tumour that cannot safely be biopsied again. [See the programmes](#programmes).
+
+</div>
+</details>
+
+</div>
+
 <br>
 
-> **Research Assistant – BSL-3 Laboratory** (May 2025 – Present)
+<a id="programmes"></a>
 
-> **Research Assistant – Bioinformatics & scRNA-seq** (Jul 2024 – Present)
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-programmes-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-programmes-light.svg" height="52" alt="Three research programmes"></picture></h3>
 
-> **Laboratory Technician** (Apr 2023 – Jul 2024)
+Infection, cancer and pregnancy each push the immune system in a different direction: towards defence, towards exhaustion, towards tolerance. I study all three with the same toolkit, so findings and methods move between them. **Select a card to open that programme on my website.**
 
-- **High bio-safety level Execution:** Spearhead critical research on *Mycobacterium tuberculosis* within a BSL-3 environment, adhering to rigorous biosafety protocols.
-- **End-to-End scRNA-seq Architecture:** Execute highly volatile wet-lab techniques for single-cell RNA-seq sample prep, optimizing cell viability to mitigate pre-analytical stress.
-- **Immunology Research:** Orchestrate molecular cloning/knock-out on Tuberculosis, host-pathogen interaction functional studies, and other molecular experiments.
+<div align="center">
+
+<a href="https://hongthai-lenguyen.github.io/projects/meningitis-host-response.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/programme-meningitis-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/programme-meningitis-light.svg" width="274" alt="Programme 01. Host response in meningitis. OUCRU, Vietnam. Published and ongoing."></picture></a>
+<a href="https://hongthai-lenguyen.github.io/projects/dmg-adapts-brain-cancer.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/programme-brain-cancer-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/programme-brain-cancer-light.svg" width="274" alt="Programme 02. Immunity in paediatric brain cancer. DMG-ADAPTS, Newcastle. Planned PhD research."></picture></a>
+<a href="https://hongthai-lenguyen.github.io/projects/equine-early-pregnancy.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/programme-pregnancy-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/programme-pregnancy-light.svg" width="274" alt="Programme 03. Maternal immunity in early pregnancy. Equine model, Newcastle. Manuscript in preparation."></picture></a>
+
+</div>
+
+<details>
+<summary><b>01 · Host response in meningitis</b>: samples, omics and models</summary>
+<br>
+
+*How does the immune response inside the central nervous system differ from blood in tuberculous meningitis, and which signatures separate it from other meningitis?*
+
+- **Where:** OUCRU Tuberculosis Group, Vietnam, in collaboration with the Klenerman Lab, University of Oxford
+- **Samples:** paired CSF and blood from patients with TBM, with and without HIV, and with bacterial, viral and cryptococcal meningitis; whole blood from pulmonary TB
+- **Omics:** scRNA-seq 3′, fixed-RNA (Flex), bulk RNA-seq, LC-MS metabolomics
+- **Models:** integration, deconvolution, regulons (SCENIC), metabolite to transcription-factor links
 
 </details>
 
 <details>
-<summary><strong>💻 Pythia Biosciences | Ho Chi Minh City, Vietnam</strong></summary>
+<summary><b>02 · Immunity in paediatric brain cancer</b>: samples, omics and models</summary>
 <br>
 
-> **Bioinformatician and Data Scientist** (Jun 2024 – Present)
+*Can longitudinal immune profiling of blood and CSF predict how diffuse midline glioma adapts to therapy, so treatment can be sequenced without repeat biopsies?*
 
-- **Data Handling:** Construct single-cell databases across multiple cancer diseases, integrating multiple published datasets.
+- **Where:** DMG-ADAPTS, Cancer Signalling Research Group, University of Newcastle, Australia (Prof Matt Dun)
+- **Samples:** tumour biopsies and autopsy tissue, serial CSF and blood across treatment, humanised patient-derived xenograft models
+- **Omics:** scRNA-seq with scTCR-seq, spatial (Visium, Xenium), CSF proteomics (Olink)
+- **Models:** foundation-model embeddings, MOFA+ and MEFISTO, graph neural networks, longitudinal prediction
 
 </details>
 
 <details>
-<summary><strong>🧪 VNUHCM - University of Science | Ho Chi Minh City, Vietnam</strong></summary>
+<summary><b>03 · Maternal immunity in early pregnancy</b>: samples, omics and models</summary>
 <br>
 
-> **Laboratory Researcher & Thesis Candidate** (Aug 2019 – May 2023)
+*How does the maternal blood immune system shift at the onset of maternal recognition of pregnancy, before the embryo attaches?*
 
-- **In Silico Protein Modeling & Computational Design:** Mined complex Terpene Synthase sequences, executing structural classification, active site localization, and truncated sequence engineering.
-- **Protein Expression & Validation:** Transformed recombinant plasmids into specialized *E. coli* strains. Purified Terpene Synthase using targeted affinity chromatography and quantified enzymatic activity via Gas Chromatography-Mass Spectrometry (GC-MS).
+- **Where:** with Dr Aleona Swegen, Centre for Reproductive Science, University of Newcastle, Australia
+- **Samples:** matched pregnant and non-pregnant PBMC from the same mares, at day 8 after ovulation
+- **Omics:** scRNA-seq 5′, BCR V(D)J, public cohort integration
+- **Models:** Harmony, MiloR, hdWGCNA, pySCENIC, CellChat and trajectories
+
+</details>
+
+<sub>Ongoing and planned work is described by design. Findings are shared once they are published. Illustrations are schematic, not data.</sub>
+
+<br>
+
+<a id="bench"></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-bench-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-bench-light.svg" height="52" alt="From bench to model"></picture></h3>
+
+<a href="https://hongthai-lenguyen.github.io/#integration"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/bench-to-model-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/bench-to-model-light.svg" width="100%" alt="A loop of eight steps. Wet lab: patient, containment, cell handling, assay. Dry lab: processing, integration, modelling. Then validation back at the bench."></picture></a>
+
+<details>
+<summary><b>What happens at each step</b></summary>
+<br>
+
+| Step | What happens |
+| :-- | :-- |
+| **1 · Patient** | Blood and CSF from consented clinical cohorts, and tumour tissue in the PhD, with clinical metadata beside every sample |
+| **2 · Containment** | Clinical specimens under BSL-2; viable *M. tuberculosis* strains and infection models under BSL-3 |
+| **3 · Cell handling** | Protect fragile cells and limit stress; choose fresh or fixed chemistry from cellularity and timing |
+| **4 · Assay** | 3′ and 5′ single-cell libraries, V(D)J and fixed-RNA now; spatial and CSF proteomics in the PhD |
+| **5 · Processing** | Alignment, ambient-RNA and doublet removal, sample-specific QC, harmonisation across donors and batches |
+| **6 · Integration** | Cell-state annotation, donor-level statistics, omics layers joined on the same patients |
+| **7 · Modelling** | Regulatory networks, communication and trajectories now; factor models and graph neural networks next |
+| **8 · Back to bench** | CITE-seq, flow cytometry or infection models to test what the analysis predicts |
+
+</details>
+
+<br>
+
+<a id="publications"></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-publications-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-publications-light.svg" height="52" alt="Publications"></picture></h3>
+
+**Single-cell profiling of blood and cerebrospinal fluid in tuberculous meningitis reveals immune cell heterogeneity**<br>
+Tram T.T.B., Lucy G., **Le Nguyen H.T.**, Nguyen T.T.T., *et al.* · *The Journal of Immunology* (2025) · [10.1093/jimmun/vkaf186](https://doi.org/10.1093/jimmun/vkaf186)<br>
+<sub>My part: integrative transcriptomic analysis across blood and CSF. Read the [OUCRU news story](https://www.oucru.org/new-study-maps-immune-cells-fuelling-harmful-inflammation-in-tbm/).</sub>
+
+**Functional characterization of a novel bark-specific multi-product monoterpene synthase from the rubber tree (*Hevea brasiliensis*)**<br>
+Tran H.T.D., **Le T.N.H.**, Pham B.T.M., Nguyen T.T.H. · *Functional Plant Biology* (2025) · [10.1071/FP25129](https://doi.org/10.1071/FP25129)<br>
+<sub>My part: protein function prediction, truncated construct design, cloning, expression, purification and GC–MS.</sub>
+
+**Whole blood transcriptional responses associated with bacterial burden in pulmonary tuberculosis**<br>
+Le N.T.H., Thai T.M., Hai H.T., Hong V.L., **Le Nguyen H.T.**, Trinh T., Thu D.D.A., Ha D.T.M., Nghia H.D.T., Thwaites G., Thuong N.T.T. · *bioRxiv* (2026), preprint, not peer reviewed · [10.64898/2026.01.29.702471](https://doi.org/10.64898/2026.01.29.702471)<br>
+<sub>My part: deconvolution pipelines that estimate immune-cell composition from bulk RNA-seq with single-cell references.</sub>
+
+<br>
+
+<a id="experience"></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-experience-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-experience-light.svg" height="52" alt="Experience"></picture></h3>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/timeline-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/timeline-light.svg" width="100%" alt="Timeline. VNUHCM University of Science thesis, 2019 to 2023. Pasteur Institute, 2021. BioTuring, 2022. OUCRU Tuberculosis Group, 2023 to present. Pythia Biosciences, 2024 to present. University of Newcastle collaborator, 2026 to present. Next: PhD, DMG-ADAPTS."></picture>
+
+**Select a role to read more.**
+
+<details>
+<summary><b>Oxford University Clinical Research Unit (OUCRU)</b> · Tuberculosis Group · Apr 2023 to present</summary>
+<br>
+
+Research Assistant, BSL-3 Laboratory (since Jul 2025) · Research Assistant, Bioinformatics and scRNA-seq (since May 2024) · Laboratory Technician (Apr 2023 to Jul 2024)
+
+- Culture and process viable *M. tuberculosis* clinical strains under BSL-3, including monocyte-derived macrophage infection models.
+- Design end-to-end scRNA-seq workflows that protect viability and reduce stress-induced artefacts.
+- Build pipelines that integrate single-cell and bulk transcriptomic data for host–pathogen studies.
+- Perform molecular cloning, gene knock-outs and functional assays on tuberculosis pathogenesis.
 
 </details>
 
 <details>
-<summary><strong>🧬 BioTuring | Ho Chi Minh City, Vietnam</strong></summary>
+<summary><b>University of Newcastle, Australia</b> · Bioinformatics collaborator · Mar 2026 to present</summary>
 <br>
 
-> **Bioinformatics Analyst** (Mar 2022 – Jul 2022)
-
-- **Data Harmonization & API Engineering:** Engineered Python-based pipelines (Pandas) to parse and harmonize highly heterogeneous scRNA-seq datasets for integration into the BioTuring API ecosystem.
-- **Dimensionality Reduction:** Systematically eliminated artifactual noise, reformatting massive matrices into structured formats.
+- Single-cell immune profiling of early equine pregnancy, including BCR recovery from raw 5′ V(D)J data, with QCIF.
 
 </details>
 
 <details>
-<summary><strong>🦠 Pasteur Institute | Ho Chi Minh City, Vietnam</strong></summary>
+<summary><b>Pythia Biosciences</b> · Bioinformatician and Data Scientist · Jun 2024 to present</summary>
 <br>
 
-> **Laboratory Technician – Virology & Molecular Diagnostics** (May 2021 – Aug 2021)
-
-- **High-Throughput Diagnostics:** Executed rigorous Real-Time PCR diagnostics during the COVID-19 pandemic to rapidly detect circulating viral strains.
-- **Multiplex Assay Execution:** Performed complex Trioplex RT-PCR assays for Dengue, Chikungunya, and Zika, alongside Four-Plex RT-PCR for Dengue serotypes.
+- Develop large single-cell databases across cancer types by integrating and harmonising public datasets.
+- Implement data-standardisation pipelines for downstream analytics and platform deployment.
 
 </details>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" />
-</div>
+<details>
+<summary><b>Earlier roles</b> · VNUHCM University of Science, BioTuring, Pasteur Institute</summary>
+<br>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="25" height="25" /> Projects
+- **VNUHCM University of Science**, undergraduate thesis researcher (Aug 2019 to May 2023): terpene synthase mining and active-site analysis, expression in *E. coli*, purification and GC–MS.
+- **BioTuring**, Bioinformatics Analyst (Mar to Jul 2022): curated and harmonised heterogeneous scRNA-seq datasets.
+- **Pasteur Institute, Ho Chi Minh City**, Laboratory Technician, internship (May to Aug 2021): RT-PCR for SARS-CoV-2, Trioplex (dengue, chikungunya, Zika) and four-plex dengue assays.
 
-<div align="center">
-  <img src="https://wsrv.nl/?url=media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif&h=50&w=1000&fit=cover&output=gif&n=-1" width="100%" height="50" alt="Data DNA Line">
-</div>
-
-| ⚙️ Repository                                                                                                | 🎯 Scientific Objective & Technical Impact                                                                                                                                                                                                               |
-| :------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **[R21-COVID19_Immune_Atlas](https://github.com/hongthai-lenguyen/R21-COVID19_Immune_Atlas)**<br>*(Pet Project)* | **Objective:** Build a high-resolution computational atlas of circulating immune cells in acute and convalescent COVID-19 patients.<br>**Impact:** Discovers rare cellular states and derives predictive immuno-signatures of severity.                |
-| **[TerpeneSynthase_Mechanism](https://github.com/hongthai-lenguyen/HbTPS24_Structure2Mechanism)**<br>*(Pet Project)* | **Objective:** Elucidate the dual catalytic mechanism of a multi-product terpene synthase via an integrated computational workflow.<br>**Impact:** Explains how a single active site catalyses two independent reaction families and yields mutational predictions. |
-| **[TB_Regulatory_Landscape](https://github.com/hongthai-lenguyen/TB_Regulatory_Landscape)**<br>*(Self-hosted Project – Drafting Paper)* | **Objective:** Define the serum metabolite-driven transcription factor landscape in active Tuberculosis.<br>**Impact:** Uncovers the regulatory framework linking systemic metabolism to immune transcription.                                           |
-| **[TBM_FixationBenchmark_scRNAseq](https://github.com/hongthai-lenguyen/TBM_FixationBenchmark_scRNAseq)**<br>*(Ongoing Project @ OUCRU)* | **Objective:** Develop a rigorous benchmarking framework to evaluate cellular fixation protocols for scRNA-seq.<br>**Impact:** Optimizes sample preservation workflows to mitigate transcriptional drift prior to droplet encapsulation.                   |
-| **[TBMvsCNS_scRNAseq_OUCRU](https://github.com/hongthai-lenguyen/TBMvsCNS_scRNAseq_OUCRU)**<br>*(Ongoing Project @ OUCRU)* | **Objective:** Characterize single-cell transcriptomic profiles of paired CSF and PBMCs in Tuberculous Meningitis.<br>**Impact:** Reveals TBM-specific immune signatures and delineates neuro-immune axes across physiological compartments.             |
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" />
-</div>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="Chart Increasing" width="25" height="25" /> GitHub Analytics
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake-dark.svg?v=1797860966">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake.svg?v=1797860966">
-    <img alt="Snake animation Contribution Graph" src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake.svg?v=1797860966">
-  </picture>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-readme-stats.svg?v=1797860966" height="150" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=hongthai-lenguyen&theme=transparent&hide_border=true&title_color=10B981&ring=10B981&fire=10B981&dates=777777&sideLabels=777777&sideNums=777777&count_private=true" height="150" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" />
-</div>
-
-## 🛡️ Laboratory Containment, Biosafety & Hardware Credentials
-
-- **[BSL-3] Biosafety Level 3 Certification:** Certified by the *National Institute of Hygiene and Epidemiology (NIHE)*. Extensive hands-on experience in the secure handling and processing of viable *Mycobacterium tuberculosis* and other dangerous pathogens in a BSL-3 environment.
-- **[BSL-2] Biosafety Level 2 Certification:** Certified by the *Pasteur Institute* with expert proficiency in sterile cell culture, viral vector handling, and primary human tissue processing.
-- **[HPC] Low-Level Systems Architecture:** Proficient in bare-metal hardware optimization, kernel-level parameter tuning, and maximizing computational density for heavy sustained bioinformatics workloads (e.g., executing prolonged GROMACS molecular dynamics simulations).
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" />
-</div>
-
-## 🎓 Academic Credentials
-
-**Bachelor of Science in Biotechnology** *VNUHCM - University of Science, Ho Chi Minh City, Vietnam* | *Aug 2023*
-
-- **Thesis:** Integration of computational protein modeling, cloning, expression, and functional characterization of multi-product Terpene Synthase.
+</details>
 
 <br>
 
----
+<a id="work"></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-work-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-work-light.svg" height="52" alt="Selected work"></picture></h3>
+
+**Select a card to open the case study.**
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=800&lines=%F0%9F%8C%8D+%22From+molecules+to+mechanisms...%22;...connecting+biology+through+data+and+discovery.+%F0%9F%8C%8D" alt="Typing SVG" />
-  </a>
+
+<a href="https://hongthai-lenguyen.github.io/projects/tbm-single-cell-atlas.html"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-atlas-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-atlas-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-atlas-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-atlas-light.svg" width="98%" alt="Single-cell atlas of tuberculous meningitis, published. Which immune signatures separate TBM from other CNS infections, across paired CSF and blood?"></picture></a>
+<a href="https://hongthai-lenguyen.github.io/projects/flex-vs-fresh-benchmark.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-flex-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-flex-light.svg" width="412" alt="Fixed versus fresh profiling of CSF, ongoing. Can fixed-RNA chemistry make small, fragile clinical samples reliable to profile?"></picture></a>
+<a href="https://hongthai-lenguyen.github.io/projects/tb-metabolic-handshake.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-tb-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-tb-light.svg" width="412" alt="TB regulatory landscape, manuscript in preparation. How do serum metabolites reprogramme immune-cell transcription in active tuberculosis?"></picture></a>
+<a href="https://hongthai-lenguyen.github.io/projects/dmg-adapts-brain-cancer.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-dmg-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-dmg-light.svg" width="412" alt="DMG-ADAPTS, planned PhD research. Can blood and CSF show how a brain tumour adapts to therapy?"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-hbtps24-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/work-hbtps24-light.svg" width="412" alt="HbTPS24, from structure to mechanism, personal project. How does one terpene synthase active site run two reaction families?"></picture>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-repos-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-repos-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-repos-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-repos-light.svg" width="94%" alt="Open repositories"></picture>
+
+<a href="https://github.com/hongthai-lenguyen/R21-COVID19_Immune_Atlas"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/repo-covid-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/repo-covid-light.svg" width="274" alt="R21-COVID19_Immune_Atlas: re-analysis of the public flow cytometry dataset from Mathew et al., Science 2020"></picture></a>
+<a href="https://github.com/hongthai-lenguyen/Slurm_HPC_Guide"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/repo-slurm-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/repo-slurm-light.svg" width="274" alt="Slurm_HPC_Guide: batch scripts, parallelism, job arrays and workflow automation for researchers"></picture></a>
+<a href="https://github.com/hongthai-lenguyen/hongthai-lenguyen.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/repo-site-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/repo-site-light.svg" width="274" alt="hongthai-lenguyen.github.io: the source of my portfolio website"></picture></a>
+
 </div>
+
+<details>
+<summary><b>The same list as text</b></summary>
+<br>
+
+- **[Single-cell atlas of tuberculous meningitis](https://hongthai-lenguyen.github.io/projects/tbm-single-cell-atlas.html)** · *published*<br>Which immune signatures separate TBM from other CNS infections, across paired CSF and blood?
+- **[Fixed versus fresh profiling of CSF](https://hongthai-lenguyen.github.io/projects/flex-vs-fresh-benchmark.html)** · *ongoing*<br>Can fixed-RNA chemistry make small, fragile clinical samples reliable to profile?
+- **[TB regulatory landscape](https://hongthai-lenguyen.github.io/projects/tb-metabolic-handshake.html)** · *manuscript in preparation*<br>How do serum metabolites reprogramme immune-cell transcription in active tuberculosis?
+- **[DMG-ADAPTS](https://hongthai-lenguyen.github.io/projects/dmg-adapts-brain-cancer.html)** · *planned PhD research*<br>Can blood and CSF show how a brain tumour adapts to therapy?
+- **HbTPS24, from structure to mechanism** · *personal project*<br>How does one terpene synthase active site run two reaction families?
+
+**Open repositories**
+
+- **[R21-COVID19_Immune_Atlas](https://github.com/hongthai-lenguyen/R21-COVID19_Immune_Atlas)**: re-analysis of the public flow cytometry dataset from Mathew et al. (*Science*, 2020), looking for immune signatures in COVID-19.
+- **[Slurm_HPC_Guide](https://github.com/hongthai-lenguyen/Slurm_HPC_Guide)**: batch scripts, parallelism, job arrays and workflow automation for researchers.
+- **[hongthai-lenguyen.github.io](https://github.com/hongthai-lenguyen/hongthai-lenguyen.github.io)**: the source of my portfolio website.
+
+</details>
+
+<br>
+
+<a id="toolkit"></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-toolkit-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-toolkit-light.svg" height="52" alt="Toolkit"></picture></h3>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/toolkit-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/toolkit-light.svg" width="100%" alt="Moving list of tools and techniques. The full list is in the table below."></picture>
+
+<details>
+<summary><b>The full toolkit</b></summary>
+<br>
+
+| | |
+| :-- | :-- |
+| **Multi-omics** | scRNA-seq 3′, 5′ and Flex · BCR and TCR V(D)J · bulk RNA-seq · deconvolution · metabolomics integration · Cell Ranger · SoupX · Scrublet · Harmony |
+| **Statistics and networks** | DESeq2 pseudobulk · MAST · MiloR · hdWGCNA · SCENIC and pySCENIC · CellChat · Monocle3 · PAGA. Next: MOFA+ and graph neural networks |
+| **Code** | R · Python · Seurat · Scanpy · Nextflow · Docker · Linux · Bash · Slurm |
+| **Bench** | BSL-2 clinical specimens · BSL-3 *M. tuberculosis* · scRNA-seq libraries · macrophage infection · cloning and knock-outs · protein purification · GC–MS · multiplex RT-PCR and qPCR |
+| **Structural biology** | ColabFold and AlphaFold2 · AutoDock Vina · GROMACS · PyMOL |
+
+</details>
+
+<br>
+
+<a id="training"></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-training-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-training-light.svg" height="52" alt="Education and biosafety"></picture></h3>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer&text=Turning%20Pipettes%20Into%20Pipelines&fontSize=30&fontAlignY=70&fontColor=ffffff&animation=twinkling" width="100%" />
+
+<a href="https://hongthai-lenguyen.github.io/projects/dmg-adapts-brain-cancer.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-phd-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-phd-light.svg" width="412" alt="PhD, incoming. DMG-ADAPTS, University of Newcastle, Australia"></picture></a>
+<a href="https://hongthai-lenguyen.github.io/#education"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-bsc-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-bsc-light.svg" width="412" alt="BSc in Biotechnology, VNUHCM University of Science, Ho Chi Minh City"></picture></a>
+<a href="https://hongthai-lenguyen.github.io/#education"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-bsl3-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-bsl3-light.svg" width="274" alt="Biosafety level 3, certified by the National Institute of Hygiene and Epidemiology (NIHE), Vietnam"></picture></a>
+<a href="https://hongthai-lenguyen.github.io/#education"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-bsl2-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-bsl2-light.svg" width="274" alt="Biosafety level 2, certified by the Pasteur Institute, Vietnam"></picture></a>
+<a href="https://hongthai-lenguyen.github.io/#education"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-award-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/edu-award-light.svg" width="274" alt="Outstanding Poster Presentation Award, 2023, University of Tsukuba and University of Science Joint Symposium in Biomedical Science"></picture></a>
+
+</div>
+
+<details>
+<summary><b>Full titles and institutions</b></summary>
+<br>
+
+- **PhD (incoming)**, DMG-ADAPTS, University of Newcastle, Australia
+- **BSc in Biotechnology**, VNUHCM University of Science, Ho Chi Minh City
+- **BSL-3**, certified by the National Institute of Hygiene and Epidemiology (NIHE), Vietnam
+- **BSL-2**, certified by the Pasteur Institute, Vietnam
+- **Outstanding Poster Presentation Award** (2023), University of Tsukuba – University of Science Joint Symposium in Biomedical Science
+
+</details>
+
+<br>
+
+<a id="activity"></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-activity-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-activity-light.svg" height="52" alt="GitHub activity"></picture></h3>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake-dark.svg?v=1797998461"><img alt="A snake moving across my GitHub contribution calendar" src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake.svg?v=1797998461" width="100%"></picture>
+
+<img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-readme-stats.svg?v=1797998461" height="150" alt="GitHub statistics">
+<img src="https://streak-stats.demolab.com/?user=hongthai-lenguyen&theme=transparent&hide_border=true&title_color=10B981&ring=10B981&fire=10B981&currStreakLabel=10B981&dates=777777&sideLabels=777777&sideNums=777777&currStreakNum=777777" height="150" alt="GitHub contribution streak">
+
+<br>
+
+I welcome conversations about immune multi-omics across infection, cancer and pregnancy.<br>
+<b><a href="https://hongthai-lenguyen.github.io">Visit my website</a> · <a href="https://hongthai-lenguyen.github.io/activities/">See the photo gallery</a> · <a href="https://hongthai-lenguyen.github.io/blog/">Read the blog</a> · <a href="mailto:hongthai.lenguyen@outlook.com">Write to me</a></b>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/footer-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/footer-light.svg" width="100%" alt="From molecules to mechanisms. Turning pipettes into pipelines."></picture>
+
+<img src="https://komarev.com/ghpvc/?username=hongthai-lenguyen&label=Profile%20views&color=6a55a0&style=flat-square" alt="Profile views">
+
 </div>
