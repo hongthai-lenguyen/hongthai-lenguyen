@@ -1,15 +1,15 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/hero-light.svg" width="100%" alt="HongThai LeNguyen. Computational biologist: wet lab, dry lab and AI. How the human immune system adapts when it meets a pathogen, a tumour or a pregnancy."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/hero-light.svg" width="100%" alt="HongThai LeNguyen. Computational biologist: wet lab, dry lab and AI. How the human immune system adapts when it meets a pathogen, a tumour or a pregnancy."></picture>
 
-<a href="https://hongthai-lenguyen.github.io"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/portfolio-badge.svg" width="100%" alt="Explore my research on my portfolio website: hongthai-lenguyen.github.io"></a>
+<a href="https://hongthai-lenguyen.github.io"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/portfolio-badge-phone.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/portfolio-badge.svg" width="100%" alt="Explore my research on my portfolio website: hongthai-lenguyen.github.io"></picture></a>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-contact-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-contact-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-contact-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-contact-light.svg" width="94%" alt="Get in touch"></picture>
 
-<a href="mailto:hongthai.lenguyen@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-email-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-email-light.svg" height="43" alt="Email"></picture></a>
-<a href="https://www.linkedin.com/in/hong-thai-le-nguyen/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-linkedin-light.svg" height="43" alt="LinkedIn"></picture></a>
-<a href="https://orcid.org/0009-0009-2296-3506"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-orcid-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-orcid-light.svg" height="43" alt="ORCID 0009-0009-2296-3506"></picture></a>
-<a href="https://www.oucru.org/people/le-nguyen-hong-thai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-oucru-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-oucru-light.svg" height="43" alt="OUCRU researcher profile"></picture></a>
+<a href="mailto:hongthai.lenguyen@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-email-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-email-light.svg" height="40" alt="Email"></picture></a>
+<a href="https://www.linkedin.com/in/hong-thai-le-nguyen/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>
+<a href="https://orcid.org/0009-0009-2296-3506"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-orcid-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-orcid-light.svg" height="40" alt="ORCID 0009-0009-2296-3506"></picture></a>
+<a href="https://www.oucru.org/people/le-nguyen-hong-thai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-oucru-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/link-oucru-light.svg" height="40" alt="OUCRU researcher profile"></picture></a>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-page-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-page-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-page-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/label-page-light.svg" width="94%" alt="On this page"></picture>
 
@@ -28,9 +28,9 @@
 
 <a id="about"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-about-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-about-light.svg" height="52" alt="About me"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-about-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-about-light.svg" height="42" alt="About me"></picture></h3>
 
-<a href="https://hongthai-lenguyen.github.io/activities/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/about-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/about-light.svg" width="100%" alt="HongThai LeNguyen in the laboratory at OUCRU. I study the human immune response with multi-omics, and I generate much of that data myself. Omics layers: single-cell, repertoire, spatial, proteomic and metabolomic."></picture></a>
+<a href="https://hongthai-lenguyen.github.io/activities/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/about-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/about-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/about-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/about-light.svg" width="100%" alt="HongThai LeNguyen in the laboratory at OUCRU. I study the human immune response with multi-omics, and I generate much of that data myself. Omics layers: single-cell, repertoire, spatial, proteomic and metabolomic."></picture></a>
 
 I work with **clinical samples**, and with **pathogenic bacteria in BSL-2 and BSL-3** laboratories. I connect the omics layers measured from them, then model them computationally.
 
@@ -44,7 +44,7 @@ I work with **clinical samples**, and with **pathogenic bacteria in BSL-2 and BS
 
 <div align="center">
 
-**My story in three parts. Select one to open it.**
+<sub>My story in three parts. Select one to open it.</sub>
 
 <details>
 <summary><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-start-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-start-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-start-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/open-start-light.svg" width="94%" alt="Where it started"></picture></summary>
@@ -86,9 +86,11 @@ Tuberculous meningitis showed me how much of the immune response in the brain ca
 
 <a id="programmes"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-programmes-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-programmes-light.svg" height="52" alt="Three research programmes"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-programmes-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-programmes-light.svg" height="42" alt="Three research programmes"></picture></h3>
 
-Infection, cancer and pregnancy each push the immune system in a different direction: towards defence, towards exhaustion, towards tolerance. I study all three with the same toolkit, so findings and methods move between them. **Select a card to open that programme on my website.**
+Infection, cancer and pregnancy each push the immune system in a different direction: towards defence, towards exhaustion, towards tolerance. I study all three with the same toolkit, so findings and methods move between them.
+
+<sub>Select a card to open that programme on my website.</sub>
 
 <div align="center">
 
@@ -143,9 +145,9 @@ Infection, cancer and pregnancy each push the immune system in a different direc
 
 <a id="bench"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-bench-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-bench-light.svg" height="52" alt="From bench to model"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-bench-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-bench-light.svg" height="42" alt="From bench to model"></picture></h3>
 
-<a href="https://hongthai-lenguyen.github.io/#integration"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/bench-to-model-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/bench-to-model-light.svg" width="100%" alt="A loop of eight steps. Wet lab: patient, containment, cell handling, assay. Dry lab: processing, integration, modelling. Then validation back at the bench."></picture></a>
+<a href="https://hongthai-lenguyen.github.io/#integration"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/bench-to-model-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/bench-to-model-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/bench-to-model-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/bench-to-model-light.svg" width="100%" alt="A loop of eight steps. Wet lab: patient, containment, cell handling, assay. Dry lab: processing, integration, modelling. Then validation back at the bench."></picture></a>
 
 <details>
 <summary><b>What happens at each step</b></summary>
@@ -168,7 +170,7 @@ Infection, cancer and pregnancy each push the immune system in a different direc
 
 <a id="publications"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-publications-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-publications-light.svg" height="52" alt="Publications"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-publications-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-publications-light.svg" height="42" alt="Publications"></picture></h3>
 
 **Single-cell profiling of blood and cerebrospinal fluid in tuberculous meningitis reveals immune cell heterogeneity**<br>
 Tram T.T.B., Lucy G., **Le Nguyen H.T.**, Nguyen T.T.T., *et al.* · *The Journal of Immunology* (2025) · [10.1093/jimmun/vkaf186](https://doi.org/10.1093/jimmun/vkaf186)<br>
@@ -186,11 +188,11 @@ Le N.T.H., Thai T.M., Hai H.T., Hong V.L., **Le Nguyen H.T.**, Trinh T., Thu D.D
 
 <a id="experience"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-experience-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-experience-light.svg" height="52" alt="Experience"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-experience-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-experience-light.svg" height="42" alt="Experience"></picture></h3>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/timeline-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/timeline-light.svg" width="100%" alt="Timeline. VNUHCM University of Science thesis, 2019 to 2023. Pasteur Institute, 2021. BioTuring, 2022. OUCRU Tuberculosis Group, 2023 to present. Pythia Biosciences, 2024 to present. University of Newcastle collaborator, 2026 to present. Next: PhD, DMG-ADAPTS."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/timeline-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/timeline-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/timeline-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/timeline-light.svg" width="100%" alt="Timeline. VNUHCM University of Science thesis, 2019 to 2023. Pasteur Institute, 2021. BioTuring, 2022. OUCRU Tuberculosis Group, 2023 to present. Pythia Biosciences, 2024 to present. University of Newcastle collaborator, 2026 to present. Next: PhD, DMG-ADAPTS."></picture>
 
-**Select a role to read more.**
+<sub>Select a role to read more.</sub>
 
 <details>
 <summary><b>Oxford University Clinical Research Unit (OUCRU)</b> · Tuberculosis Group · Apr 2023 to present</summary>
@@ -236,9 +238,9 @@ Research Assistant, BSL-3 Laboratory (since Jul 2025) · Research Assistant, Bio
 
 <a id="work"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-work-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-work-light.svg" height="52" alt="Selected work"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-work-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-work-light.svg" height="42" alt="Selected work"></picture></h3>
 
-**Select a card to open the case study.**
+<sub>Select a card to open the case study.</sub>
 
 <div align="center">
 
@@ -278,9 +280,9 @@ Research Assistant, BSL-3 Laboratory (since Jul 2025) · Research Assistant, Bio
 
 <a id="toolkit"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-toolkit-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-toolkit-light.svg" height="52" alt="Toolkit"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-toolkit-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-toolkit-light.svg" height="42" alt="Toolkit"></picture></h3>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/toolkit-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/toolkit-light.svg" width="100%" alt="Moving list of tools and techniques. The full list is in the table below."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/toolkit-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/toolkit-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/toolkit-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/toolkit-light.svg" width="100%" alt="Moving list of tools and techniques. The full list is in the table below."></picture>
 
 <details>
 <summary><b>The full toolkit</b></summary>
@@ -300,7 +302,7 @@ Research Assistant, BSL-3 Laboratory (since Jul 2025) · Research Assistant, Bio
 
 <a id="training"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-training-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-training-light.svg" height="52" alt="Education and biosafety"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-training-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-training-light.svg" height="42" alt="Education and biosafety"></picture></h3>
 
 <div align="center">
 
@@ -328,7 +330,7 @@ Research Assistant, BSL-3 Laboratory (since Jul 2025) · Research Assistant, Bio
 
 <a id="activity"></a>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-activity-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-activity-light.svg" height="52" alt="GitHub activity"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-activity-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/title-activity-light.svg" height="42" alt="GitHub activity"></picture></h3>
 
 <div align="center">
 
@@ -342,7 +344,7 @@ Research Assistant, BSL-3 Laboratory (since Jul 2025) · Research Assistant, Bio
 I welcome conversations about immune multi-omics across infection, cancer and pregnancy.<br>
 <b><a href="https://hongthai-lenguyen.github.io">Visit my website</a> · <a href="https://hongthai-lenguyen.github.io/activities/">See the photo gallery</a> · <a href="https://hongthai-lenguyen.github.io/blog/">Read the blog</a> · <a href="mailto:hongthai.lenguyen@outlook.com">Write to me</a></b>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/footer-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/footer-light.svg" width="100%" alt="From molecules to mechanisms. Turning pipettes into pipelines."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/footer-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/footer-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/footer-dark.svg"><img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/main/assets/footer-light.svg" width="100%" alt="From molecules to mechanisms. Turning pipettes into pipelines."></picture>
 
 <img src="https://komarev.com/ghpvc/?username=hongthai-lenguyen&label=Profile%20views&color=6a55a0&style=flat-square" alt="Profile views">
 
