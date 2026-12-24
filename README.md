@@ -258,9 +258,9 @@ Research Assistant, BSL-3 Laboratory (since Jul 2025) · Research Assistant, Bio
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake-dark.svg?v=1798085244"><img alt="A snake moving across my GitHub contribution calendar" src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake.svg?v=1798085244" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake-dark.svg?v=1798117040"><img alt="A snake moving across my GitHub contribution calendar" src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-contribution-grid-snake.svg?v=1798117040" width="100%"></picture>
 
-<img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-readme-stats.svg?v=1798085244" width="48.5%" alt="GitHub statistics"><img src="https://streak-stats.demolab.com/?user=hongthai-lenguyen&theme=transparent&hide_border=true&title_color=10B981&ring=10B981&fire=10B981&currStreakLabel=10B981&dates=777777&sideLabels=777777&sideNums=777777&currStreakNum=777777" width="51.4%" alt="GitHub contribution streak">
+<img src="https://raw.githubusercontent.com/hongthai-lenguyen/hongthai-lenguyen/output/github-readme-stats.svg?v=1798117040" width="48.5%" alt="GitHub statistics"><img src="https://streak-stats.demolab.com/?user=hongthai-lenguyen&theme=transparent&hide_border=true&title_color=10B981&ring=10B981&fire=10B981&currStreakLabel=10B981&dates=777777&sideLabels=777777&sideNums=777777&currStreakNum=777777" width="51.4%" alt="GitHub contribution streak">
 
 <br>
 
